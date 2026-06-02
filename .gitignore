@@ -1,0 +1,11 @@
+pychache/
+*.pyc
+.env
+venv/
+.venv/
+node_modules/
+.idea/
+.vscode/
+*.log
+temp/
+backup/
